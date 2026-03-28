@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rose_primary">#C77BA6</color>
+    <color name="rose_primary_dark">#A85F89</color>
+    <color name="rose_secondary">#F1D7E5</color>
+    <color name="sage_green">#7FB77E</color>
+
+    <color name="cream_bg">#FFF8FB</color>
+    <color name="soft_lilac">#F5ECF7</color>
+    <color name="soft_pink">#FCEBF3</color>
+
+    <color name="text_dark">#4F3244</color>
+    <color name="text_secondary">#745C6C</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <color name="white_transparent_80">#CCFFFFFF</color>
+    <color name="white_transparent_55">#8CFFFFFF</color>
+    <color name="white_transparent_35">#59FFFFFF</color>
+</resources>
